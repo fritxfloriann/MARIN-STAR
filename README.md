@@ -22,7 +22,7 @@ Since the game features mature themes and sensitive topics, please read `CONTENT
 
 ### HIATUS NOTE
 
-Floria Blackthrone and Andrew Blackthrone are taking a hiatus to focus more on school projects, cope with burnout, and prioritize other important things. This hiatus comes with uncertainty, as there is no planned end date on the horizon. While the project is on hold, you can still wait for the release of MARIN★ (マリン・スター).
+Floria Blackthrone and Andrew Blackthrone are taking a hiatus to focus more on school projects, cope with burnout, and prioritize other important things. Both of us will be planning to return next month after school break comes. Thank you for your patience.
 
 ## Copyright & Intellectual Property
 
